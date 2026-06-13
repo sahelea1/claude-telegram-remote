@@ -1,0 +1,40 @@
+{
+  "name": "claude-telegram-remote",
+  "version": "0.2.0",
+  "description": "Telegram remote-control bridge for Claude Code / Claude Agent SDK sessions.",
+  "type": "module",
+  "bin": {
+    "claude-telegram-remote": "dist/index.js",
+    "claude-telegram-remote-setup": "dist/setup.js",
+    "claude-telegram-remote-doctor": "dist/doctor.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/index.ts",
+    "setup": "tsx src/setup.ts",
+    "doctor": "tsx src/doctor.ts",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.3.144",
+    "dotenv": "^16.4.7",
+    "telegraf": "^4.16.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "files": [
+    "dist",
+    "skills",
+    ".claude-plugin",
+    "systemd",
+    "README.md",
+    "LICENSE"
+  ]
+}

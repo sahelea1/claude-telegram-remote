@@ -1,0 +1,5 @@
+{
+  "name": "claude-telegram-remote",
+  "description": "Telegram remote control bridge for Claude Code sessions using the Claude Agent SDK stream.",
+  "version": "0.2.0"
+}
